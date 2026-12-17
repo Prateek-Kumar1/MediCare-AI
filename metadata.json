@@ -1,0 +1,11 @@
+{
+  "name": "MediCare AI - Full-Stack Healthcare Platform",
+  "description": "Comprehensive AI healthcare platform featuring ML heart disease risk prediction, AI symptom assessment, verified doctors, real-time appointments, video consultations, pharmacy orders, blood donor coordination, and hospital locator.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
